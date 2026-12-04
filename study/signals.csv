@@ -1060,3 +1060,23 @@ timestamp,ticker,signal_type,triggered_rule,action_taken,reason_if_rejected,pric
 2026-12-03T14:41:30Z,URI,entry_candidate,section5_gate,REJECTED,R:R 1.93 below the 2.0 floor,1140,quote 2026-12-03T14:41:19Z
 2026-12-03T14:41:46Z,AME,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
 2026-12-03T14:42:01Z,OKE,entry_candidate,section5_gate,REJECTED,R:R 1.86 below the 2.0 floor,91.39,quote 2026-12-03T14:41:24Z
+2026-12-04T14:37:48Z,BE,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-04T14:38:07Z,FFIV,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-04T14:38:21Z,P,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-04T14:38:42Z,AME,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-04T14:38:57Z,ANET,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-04T14:39:15Z,TRGP,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-04T14:39:37Z,TDY,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-04T14:39:54Z,GRMN,entry_candidate,section5_gate,REJECTED,stop 275.00 is a round number (Section 5),310.8,quote 2026-12-04T14:39:54Z
+2026-12-04T14:40:14Z,PWR,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-04T14:40:34Z,MPWR,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-04T14:40:54Z,NDSN,entry_candidate,section5_gate,REJECTED,ask 358.08 outside recorded entry zone 334.20-337.42,358.08,quote 2026-12-04T14:40:09Z
+2026-12-04T14:41:11Z,LMT,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-04T14:41:32Z,IFF,entry_candidate,section5_gate,REJECTED,R:R 1.76 below the 2.0 floor,86.03,quote 2026-12-04T14:41:29Z
+2026-12-04T14:41:49Z,KMI,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-04T14:42:12Z,CSCO,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-04T14:42:31Z,URI,entry_candidate,section5_gate,REJECTED,R:R 1.74 below the 2.0 floor,1143.43,quote 2026-12-04T14:42:16Z
+2026-12-04T14:42:50Z,CF,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-04T14:43:10Z,LYV,entry_candidate,section5_gate,REJECTED,ask 201.83 outside recorded entry zone 189.70-191.51,201.83,quote 2026-12-04T14:42:59Z
+2026-12-04T14:43:30Z,IEX,entry_candidate,section5_gate,REJECTED,R:R 1.84 below the 2.0 floor,239.06,quote 2026-12-04T14:43:19Z
+2026-12-04T14:43:53Z,BALL,entry_candidate,section5_gate,REJECTED,ask 67.99 outside recorded entry zone 67.33-67.93,67.99,quote 2026-12-04T14:43:47Z
