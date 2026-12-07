@@ -1080,3 +1080,23 @@ timestamp,ticker,signal_type,triggered_rule,action_taken,reason_if_rejected,pric
 2026-12-04T14:43:10Z,LYV,entry_candidate,section5_gate,REJECTED,ask 201.83 outside recorded entry zone 189.70-191.51,201.83,quote 2026-12-04T14:42:59Z
 2026-12-04T14:43:30Z,IEX,entry_candidate,section5_gate,REJECTED,R:R 1.84 below the 2.0 floor,239.06,quote 2026-12-04T14:43:19Z
 2026-12-04T14:43:53Z,BALL,entry_candidate,section5_gate,REJECTED,ask 67.99 outside recorded entry zone 67.33-67.93,67.99,quote 2026-12-04T14:43:47Z
+2026-12-07T14:38:59Z,FFIV,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-07T14:39:21Z,ANET,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-07T14:39:47Z,TRGP,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-07T14:40:12Z,GRMN,entry_candidate,section5_gate,REJECTED,ask 293.33 outside recorded entry zone 289.07-292.41,293.33,quote 2026-12-07T14:40:00Z
+2026-12-07T14:40:48Z,ATO,entry_candidate,section5_gate,REJECTED,ask 182.85 outside recorded entry zone 172.04-173.24,182.85,quote 2026-12-07T14:40:44Z
+2026-12-07T14:41:11Z,CF,entry_candidate,section5_gate,REJECTED,ask 128.75 outside recorded entry zone 121.39-122.86,128.75,quote 2026-12-07T14:41:08Z
+2026-12-07T14:41:37Z,LMT,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-07T14:42:06Z,NUE,entry_candidate,section5_gate,REJECTED,ask 270.41 outside recorded entry zone 271.26-274.82,270.41,quote 2026-12-07T14:42:00Z
+2026-12-07T14:42:34Z,TDY,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-07T14:42:58Z,IFF,system,entry,SYSTEM_ERROR,"StaleQuote: IFF: quote 93s old, limit 90s - fill deferred to the next regular session per Section 7",,logged per Section 10
+2026-12-07T14:43:22Z,NDSN,entry_candidate,section5_gate,REJECTED,ask 330.97 outside recorded entry zone 331.88-334.98,330.97,quote 2026-12-07T14:43:00Z
+2026-12-07T14:43:52Z,BALL,system,entry,SYSTEM_ERROR,"StaleQuote: BALL: quote 140s old, limit 90s - fill deferred to the next regular session per Section 7",,logged per Section 10
+2026-12-07T14:44:19Z,NEM,entry_candidate,section5_gate,REJECTED,stop 104.00 is a round number (Section 5),113.27,quote 2026-12-07T14:44:13Z
+2026-12-07T14:44:54Z,MRK,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-07T14:45:25Z,BMY,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-07T14:45:50Z,PWR,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-07T14:46:15Z,KMI,entry_candidate,section5_gate,REJECTED,p 0.306 below breakeven+10pp (0.414),33.34,quote 2026-12-07T14:46:13Z
+2026-12-07T14:46:38Z,URI,entry_candidate,section5_gate,REJECTED,R:R 1.85 below the 2.0 floor,1124.5,quote 2026-12-07T14:46:30Z
+2026-12-07T14:47:08Z,LYV,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-07T14:47:43Z,CSCO,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
