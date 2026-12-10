@@ -14,5 +14,21 @@
     "target_2": 148.2997,
     "thesis": "entry 112.99-114.71, stop 105.24, T1 131.07, T2 148.30, p=0.45; ATR(2.0x) stop, fixed-fractional sizing",
     "ticker": "NEM"
+  },
+  {
+    "direction": "long",
+    "entry_price": 111.64,
+    "entry_timestamp": "2026-12-10T14:41:34Z",
+    "invalidation": "Enter no higher than 112.69 (0.5% slippage cap); Stop at 103.49 placed at entry, not mentally; First target 129.42 (2.00R); Maximum loss 1000.00 = 1.00% of equity; Falsification trigger -- the thesis is wrong if any of these occur: a close below 103.49 (2x ATR under entry); OR a close below the 50-day EMA at 111.52; OR the HMM posterior for Bull/Recovery dropping under 40%; OR VIX closing above 30; Standing caveat (model): Model diagnostic: no state resembles Bear. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about Bear as absence of evidence, not evidence of absence; Standing caveat (model): Model diagnostic: no state resembles Recovery. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about Recovery as absence of evidence, not evidence of absence; Standing caveat (model): The model is structurally blind here: no state resembles Bear. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about Bear as absence of evidence, not evidence of absence; Standing caveat (model): The model is structurally blind here: no state resembles Recovery. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about Recovery as absence of evidence, not evidence of absence; Standing caveat (model): Baum-Welch restarts disagree by 245 nats. The fit is one of several very different local optima, so the regime map is not a stable object",
+    "position_id": "v2-20261210-f1791197a5a1dede03945c191792cccb",
+    "remaining": 117,
+    "size": 117,
+    "stop": 103.48654642398813,
+    "target_1": 129.4169,
+    "target_1_filled": 0,
+    "target_1_hit": false,
+    "target_2": 146.7038,
+    "thesis": "entry 111.27-112.99, stop 103.49, T1 129.42, T2 146.70, p=0.44; ATR(2.0x) stop, fixed-fractional sizing",
+    "ticker": "NEM"
   }
 ]
