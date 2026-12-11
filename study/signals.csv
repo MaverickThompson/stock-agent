@@ -1160,3 +1160,24 @@ timestamp,ticker,signal_type,triggered_rule,action_taken,reason_if_rejected,pric
 2026-12-10T14:41:34Z,NEM,entry_candidate,section5_gate,ENTERED,,111.64,117 shares; stop 103.49; quote 2026-12-10T14:41:34Z; order 82a61c78-7a28-4f03-ab9d-e1ffe36d4b86; client_order_id=v2-20261210-f1791197a5a1dede03945c191792cccb
 2026-12-10T14:41:48Z,GRMN,entry_candidate,section5_gate,REJECTED,R:R 1.85 below the 2.0 floor,286.91,quote 2026-12-10T14:41:19Z
 2026-12-10T14:42:00Z,KMI,entry_candidate,section5_gate,REJECTED,R:R 1.98 below the 2.0 floor,32.9,quote 2026-12-10T14:42:00Z
+2026-12-11T14:37:33Z,NEM,exit,stop,EXITED,,108.700893,qty 112 of 112; quote 2026-12-11T14:37:18Z
+2026-12-11T14:38:03Z,FFIV,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-11T14:38:32Z,FTNT,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-11T14:38:59Z,TRGP,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-11T14:39:19Z,ABNB,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-11T14:39:53Z,CSCO,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-11T14:40:24Z,LMT,entry_candidate,section5_gate,REJECTED,ask 648.57 outside recorded entry zone 612.79-618.46,648.57,quote 2026-12-11T14:40:23Z
+2026-12-11T14:40:51Z,META,entry_candidate,section5_gate,REJECTED,p 0.310 below breakeven+10pp (0.429),669.64,quote 2026-12-11T14:40:51Z
+2026-12-11T14:41:19Z,HAS,entry_candidate,section5_gate,REJECTED,stop 112.50 is a round number (Section 5),124.95,quote 2026-12-11T14:41:05Z
+2026-12-11T14:41:48Z,RCL,entry_candidate,section5_gate,REJECTED,ask 346.00 outside recorded entry zone 340.03-344.57,346,quote 2026-12-11T14:41:39Z
+2026-12-11T14:42:18Z,PTC,entry_candidate,section5_gate,REJECTED,ask 206.26 outside recorded entry zone 196.22-196.64,206.26,quote 2026-12-11T14:42:17Z
+2026-12-11T14:42:52Z,RTX,entry_candidate,section5_gate,REJECTED,ask 207.00 outside recorded entry zone 205.28-206.90,207,quote 2026-12-11T14:42:44Z
+2026-12-11T14:43:22Z,LYV,entry_candidate,section5_gate,REJECTED,ask 206.85 outside recorded entry zone 194.18-195.85,206.85,quote 2026-12-11T14:43:14Z
+2026-12-11T14:43:53Z,WELL,entry_candidate,section5_gate,REJECTED,ask 267.07 outside recorded entry zone 251.32-253.24,267.07,quote 2026-12-11T14:43:47Z
+2026-12-11T14:44:24Z,V,entry_candidate,section5_gate,REJECTED,p 0.265 below breakeven+10pp (0.415),430.92,quote 2026-12-11T14:44:21Z
+2026-12-11T14:44:57Z,AMGN,entry_candidate,section5_gate,REJECTED,ask 501.13 outside recorded entry zone 469.78-474.26,501.13,quote 2026-12-11T14:44:51Z
+2026-12-11T14:45:27Z,CCL,entry_candidate,section5_gate,REJECTED,R:R 1.98 below the 2.0 floor,30.11,quote 2026-12-11T14:45:26Z
+2026-12-11T14:45:54Z,HUM,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-11T14:46:20Z,PANW,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-11T14:46:52Z,HST,entry_candidate,section5_gate,REJECTED,position weight 26.5% exceeds 25%,25.32,quote 2026-12-11T14:46:51Z
+2026-12-11T14:47:19Z,ABBV,entry_candidate,section5_gate,REJECTED,ask 296.65 outside recorded entry zone 291.80-294.18,296.65,quote 2026-12-11T14:47:18Z
