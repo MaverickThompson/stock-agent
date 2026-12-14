@@ -14,5 +14,21 @@
     "target_2": 146.7038,
     "thesis": "entry 111.27-112.99, stop 103.49, T1 129.42, T2 146.70, p=0.44; ATR(2.0x) stop, fixed-fractional sizing",
     "ticker": "NEM"
+  },
+  {
+    "direction": "long",
+    "entry_price": 658.91,
+    "entry_timestamp": "2026-12-14T14:43:19Z",
+    "invalidation": "Enter no higher than 664.30 (0.5% slippage cap); Stop at 625.76 placed at entry, not mentally; First target 731.46 (2.00R); Maximum loss 1000.00 = 1.00% of equity; Falsification trigger -- the thesis is wrong if any of these occur: a close below 625.76 (2x ATR under entry); OR a close below the 50-day EMA at 640.94; OR the HMM posterior for Bull/Recovery dropping under 40%; OR VIX closing above 30; Note data limitation: TDY: 1 bars move >25% (check for bad prints); Standing caveat (model): Model diagnostic: no state resembles Bear. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about Bear as absence of evidence, not evidence of absence; Standing caveat (model): Model diagnostic: no state resembles Recovery. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about Recovery as absence of evidence, not evidence of absence; Standing caveat (data): Data quality: TDY: 1 bars move >25% (check for bad prints); Standing caveat (model): The model is structurally blind here: no state resembles Bear. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about Bear as absence of evidence, not evidence of absence; Standing caveat (model): The model is structurally blind here: no state resembles Recovery. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about Recovery as absence of evidence, not evidence of absence",
+    "position_id": "v2-20261214-db90d2a6d77ccec66ce83339a850de18",
+    "remaining": 28,
+    "size": 28,
+    "stop": 625.7601292816636,
+    "target_1": 731.4647,
+    "target_1_filled": 0,
+    "target_1_hit": false,
+    "target_2": 801.9345,
+    "thesis": "entry 657.47-664.52, stop 625.76, T1 731.46, T2 801.93, p=0.52; ATR(2.0x) stop, fixed-fractional sizing",
+    "ticker": "TDY"
   }
 ]
