@@ -30,5 +30,37 @@
     "target_2": 801.9345,
     "thesis": "entry 657.47-664.52, stop 625.76, T1 731.46, T2 801.93, p=0.52; ATR(2.0x) stop, fixed-fractional sizing",
     "ticker": "TDY"
+  },
+  {
+    "direction": "long",
+    "entry_price": 306.172368,
+    "entry_timestamp": "2026-12-15T14:39:16Z",
+    "invalidation": "Enter no higher than 310.45 (0.5% slippage cap); Stop at 282.07 placed at entry, not mentally; First target 362.59 (2.00R); Maximum loss 1000.00 = 1.00% of equity; Falsification trigger -- the thesis is wrong if any of these occur: a close below 282.07 (2x ATR under entry); OR a close below the 50-day EMA at 305.60; OR the HMM posterior for Bull/Recovery dropping under 40%; OR VIX closing above 30; Recovery regime: half the sized position, or wait for Bull; Standing caveat (model): Model diagnostic: no state resembles Bear. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about Bear as absence of evidence, not evidence of absence; Standing caveat (model): Model diagnostic: no state resembles HighVolatility. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about HighVolatility as absence of evidence, not evidence of absence; Standing caveat (model): The model is structurally blind here: no state resembles Bear. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about Bear as absence of evidence, not evidence of absence; Standing caveat (model): The model is structurally blind here: no state resembles HighVolatility. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about HighVolatility as absence of evidence, not evidence of absence; Standing caveat (model): Baum-Welch restarts disagree by 381 nats. The fit is one of several very different local optima, so the regime map is not a stable object",
+    "position_id": "v2-20261215-882db648660282bf93a16f32a3cd077a",
+    "remaining": 38,
+    "size": 38,
+    "stop": 282.07081961224605,
+    "target_1": 362.5884,
+    "target_1_filled": 0,
+    "target_1_hit": false,
+    "target_2": 416.2667,
+    "thesis": "entry 306.23-311.59, stop 282.07, T1 362.59, T2 416.27, p=0.43; ATR(2.0x) stop, fixed-fractional sizing",
+    "ticker": "KEYS"
+  },
+  {
+    "direction": "long",
+    "entry_price": 471.8,
+    "entry_timestamp": "2026-12-15T14:43:25Z",
+    "invalidation": "Enter no higher than 474.61 (0.5% slippage cap); Stop at 450.16 placed at entry, not mentally; First target 516.43 (2.00R); Maximum loss 1000.00 = 1.00% of equity; Falsification trigger -- the thesis is wrong if any of these occur: a close below 450.16 (2x ATR under entry); OR a close below the 50-day EMA at 453.51; OR the HMM posterior for Bull/Recovery dropping under 40%; OR VIX closing above 30; Standing caveat (model): Model diagnostic: no state resembles Bear. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about Bear as absence of evidence, not evidence of absence; Standing caveat (model): Model diagnostic: no state resembles Recovery. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about Recovery as absence of evidence, not evidence of absence; Standing caveat (model): The model is structurally blind here: no state resembles Bear. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about Bear as absence of evidence, not evidence of absence; Standing caveat (model): The model is structurally blind here: no state resembles Recovery. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about Recovery as absence of evidence, not evidence of absence; Standing caveat (model): Baum-Welch restarts disagree by 397 nats. The fit is one of several very different local optima, so the regime map is not a stable object",
+    "position_id": "v2-20261215-7887dbe4ac34ccb4fedf79add95069a7",
+    "remaining": 43,
+    "size": 43,
+    "stop": 450.159923007288,
+    "target_1": 516.4302,
+    "target_1_filled": 0,
+    "target_1_hit": false,
+    "target_2": 560.6103,
+    "thesis": "entry 470.04-474.46, stop 450.16, T1 516.43, T2 560.61, p=0.44; ATR(2.0x) stop, fixed-fractional sizing",
+    "ticker": "AMGN"
   }
 ]
