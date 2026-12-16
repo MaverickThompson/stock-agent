@@ -1221,3 +1221,24 @@ timestamp,ticker,signal_type,triggered_rule,action_taken,reason_if_rejected,pric
 2026-12-15T14:43:45Z,LMT,entry_candidate,section5_gate,REJECTED,R:R 1.88 below the 2.0 floor,610.55,quote 2026-12-15T14:43:29Z
 2026-12-15T14:44:04Z,MPWR,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
 2026-12-15T14:44:25Z,BR,entry_candidate,section5_gate,REJECTED,R:R 1.98 below the 2.0 floor,191.86,quote 2026-12-15T14:44:18Z
+2026-12-16T14:37:21Z,NEM,exit,stop,EXITED,,100.42,qty 117 of 117; quote 2026-12-16T14:37:15Z
+2026-12-16T14:37:38Z,MU,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-16T14:37:51Z,P,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-16T14:38:05Z,KEYS,entry_candidate,section5_gate,REJECTED,ask 328.65 outside recorded entry zone 313.16-318.60,328.65,quote 2026-12-16T14:37:58Z
+2026-12-16T14:38:22Z,FTNT,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-16T14:38:39Z,FFIV,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-16T14:38:54Z,CASY,entry_candidate,section5_gate,REJECTED,ask 761.71 outside recorded entry zone 753.17-761.62,761.71,quote 2026-12-16T14:38:54Z
+2026-12-16T14:39:08Z,ANET,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-16T14:39:28Z,CSCO,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-16T14:39:44Z,PTC,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-16T14:40:04Z,LYV,entry_candidate,section5_gate,REJECTED,ask 202.65 outside recorded entry zone 191.30-192.94,202.65,quote 2026-12-16T14:40:04Z
+2026-12-16T14:40:22Z,EQIX,entry_candidate,section5_gate,REJECTED,ask 1081.50 outside recorded entry zone 1015.32-1027.22,1081.5,quote 2026-12-16T14:40:14Z
+2026-12-16T14:40:40Z,MPWR,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-16T14:40:55Z,META,entry_candidate,section5_gate,REJECTED,ask 674.99 outside recorded entry zone 660.32-670.35,674.99,quote 2026-12-16T14:40:55Z
+2026-12-16T14:41:11Z,HAS,entry_candidate,section5_gate,REJECTED,ask 122.52 outside recorded entry zone 114.09-115.39,122.52,quote 2026-12-16T14:40:41Z
+2026-12-16T14:41:23Z,PLTR,entry_candidate,section5_gate,REJECTED,ask 182.00 outside recorded entry zone 178.49-181.79,182,quote 2026-12-16T14:41:20Z
+2026-12-16T14:41:40Z,NDSN,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-16T14:41:55Z,WELL,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-16T14:42:13Z,AMT,entry_candidate,section5_gate,REJECTED,R:R 1.81 below the 2.0 floor,191.69,quote 2026-12-16T14:42:11Z
+2026-12-16T14:42:29Z,TDY,entry_candidate,section5_gate,REJECTED,"cash would fall to -2.8%, below the 10% reserve",648.98,quote 2026-12-16T14:42:09Z
+2026-12-16T14:42:45Z,CBOE,entry_candidate,section5_gate,REJECTED,p 0.304 below breakeven+10pp (0.402),366.75,quote 2026-12-16T14:42:40Z
