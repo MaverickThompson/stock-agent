@@ -1282,3 +1282,24 @@ timestamp,ticker,signal_type,triggered_rule,action_taken,reason_if_rejected,pric
 2026-12-18T14:41:22Z,HUM,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
 2026-12-18T14:41:39Z,TMO,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
 2026-12-18T14:41:52Z,FFIV,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-21T14:38:05Z,AMGN,exit,stop,EXITED,,473.07,qty 43 of 43; quote 2026-12-21T14:37:42Z
+2026-12-21T14:38:22Z,MU,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-21T14:38:43Z,AMD,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-21T14:39:01Z,ZBRA,entry_candidate,section5_gate,REJECTED,ask 355.60 outside recorded entry zone 330.68-335.32,355.6,quote 2026-12-21T14:39:00Z
+2026-12-21T14:39:21Z,NTAP,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-21T14:39:36Z,KEYS,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-21T14:39:57Z,TXN,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-21T14:40:17Z,ILMN,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-21T14:40:33Z,IQV,entry_candidate,section5_gate,REJECTED,R:R 1.81 below the 2.0 floor,271.88,quote 2026-12-21T14:40:33Z
+2026-12-21T14:40:50Z,PWR,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-21T14:41:11Z,MPWR,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-21T14:41:29Z,CASY,entry_candidate,section5_gate,REJECTED,ask 813.75 outside recorded entry zone 774.93-783.45,813.75,quote 2026-12-21T14:40:59Z
+2026-12-21T14:41:50Z,NUE,entry_candidate,section5_gate,REJECTED,ask 276.43 outside recorded entry zone 267.00-270.58,276.43,quote 2026-12-21T14:41:49Z
+2026-12-21T14:42:07Z,GNRC,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-21T14:42:26Z,EQIX,entry_candidate,section5_gate,REJECTED,ask 1123.50 outside recorded entry zone 1056.47-1068.11,1123.5,quote 2026-12-21T14:42:22Z
+2026-12-21T14:42:39Z,BE,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-21T14:43:01Z,ADI,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-21T14:43:25Z,RVTY,entry_candidate,section5_gate,REJECTED,ask 168.87 outside recorded entry zone 158.62-160.71,168.87,quote 2026-12-21T14:43:23Z
+2026-12-21T14:43:44Z,HUM,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-21T14:44:03Z,TMO,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-21T14:44:20Z,TRGP,entry_candidate,section5_gate,REJECTED,ask 321.77 outside recorded entry zone 302.76-306.31,321.77,quote 2026-12-21T14:44:12Z
