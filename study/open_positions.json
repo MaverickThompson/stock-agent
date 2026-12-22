@@ -30,5 +30,37 @@
     "target_2": 416.2667,
     "thesis": "entry 306.23-311.59, stop 282.07, T1 362.59, T2 416.27, p=0.43; ATR(2.0x) stop, fixed-fractional sizing",
     "ticker": "KEYS"
+  },
+  {
+    "direction": "long",
+    "entry_price": 363.53282,
+    "entry_timestamp": "2026-12-22T14:38:40Z",
+    "invalidation": "Enter no higher than 365.93 (0.5% slippage cap); Stop at 339.30 placed at entry, not mentally; First target 413.72 (2.00R); Maximum loss 1000.00 = 1.00% of equity; Falsification trigger -- the thesis is wrong if any of these occur: a close below 339.30 (2x ATR under entry); OR a close below the 50-day EMA at 358.52; OR the HMM posterior for Bull/Recovery dropping under 40%; OR VIX closing above 30; Note data limitation: VLO: 1 bars move >25% (check for bad prints); Standing caveat (model): Model diagnostic: no state resembles Recovery. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about Recovery as absence of evidence, not evidence of absence; Standing caveat (data): Data quality: VLO: 1 bars move >25% (check for bad prints); Standing caveat (model): The model is structurally blind here: no state resembles Recovery. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about Recovery as absence of evidence, not evidence of absence",
+    "position_id": "v2-20261222-3d1be258a9c77306166eba03c85e7492",
+    "remaining": 39,
+    "size": 39,
+    "stop": 339.2956562054966,
+    "target_1": 413.7237,
+    "target_1_filled": 0,
+    "target_1_hit": false,
+    "target_2": 463.3424,
+    "thesis": "entry 361.62-366.59, stop 339.30, T1 413.72, T2 463.34, p=0.49; ATR(2.0x) stop, fixed-fractional sizing",
+    "ticker": "VLO"
+  },
+  {
+    "direction": "long",
+    "entry_price": 1048.49,
+    "entry_timestamp": "2026-12-22T14:42:01Z",
+    "invalidation": "Enter no higher than 1057.25 (0.5% slippage cap); Stop at 995.90 placed at entry, not mentally; First target 1164.16 (2.00R); Maximum loss 1000.00 = 1.00% of equity; Falsification trigger -- the thesis is wrong if any of these occur: a close below 995.90 (2x ATR under entry); OR a close below the 50-day EMA at 1016.19; OR the HMM posterior for Bull/Recovery dropping under 40%; OR VIX closing above 30; Note data limitation: EQIX: 1 bars move >25% (check for bad prints); Standing caveat (model): Model diagnostic: no state resembles Bear. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about Bear as absence of evidence, not evidence of absence; Standing caveat (model): Model diagnostic: no state resembles Recovery. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about Recovery as absence of evidence, not evidence of absence; Standing caveat (data): Data quality: EQIX: 1 bars move >25% (check for bad prints); Standing caveat (model): The model is structurally blind here: no state resembles Bear. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about Bear as absence of evidence, not evidence of absence; Standing caveat (model): The model is structurally blind here: no state resembles Recovery. The training window contains no such regime, so this model cannot ever signal one -- treat its silence about Recovery as absence of evidence, not evidence of absence",
+    "position_id": "v2-20261222-35340bf267bf7df93d0517191ede9a42",
+    "remaining": 17,
+    "size": 17,
+    "stop": 995.9038122191924,
+    "target_1": 1164.1623,
+    "target_1_filled": 0,
+    "target_1_hit": false,
+    "target_2": 1276.3347,
+    "thesis": "entry 1046.38-1057.60, stop 995.90, T1 1164.16, T2 1276.33, p=0.56; ATR(2.0x) stop, fixed-fractional sizing",
+    "ticker": "EQIX"
   }
 ]
