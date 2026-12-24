@@ -1343,3 +1343,24 @@ timestamp,ticker,signal_type,triggered_rule,action_taken,reason_if_rejected,pric
 2026-12-23T14:44:06Z,FFIV,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
 2026-12-23T14:44:21Z,IQV,entry_candidate,section5_gate,REJECTED,ask 292.17 outside recorded entry zone 271.30-274.27,292.17,quote 2026-12-23T14:44:13Z
 2026-12-23T14:44:34Z,CRWD,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-24T14:37:58Z,EQIX,system,exit,SYSTEM_ERROR,"StaleQuote: EQIX: quote 128s old, limit 90s - fill deferred to the next regular session per Section 7",,logged per Section 10
+2026-12-24T14:38:20Z,HPE,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-24T14:38:47Z,AMD,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-24T14:39:22Z,VLO,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-24T14:39:44Z,PSX,entry_candidate,section5_gate,REJECTED,ask 267.75 outside recorded entry zone 253.93-256.79,267.75,quote 2026-12-24T14:39:43Z
+2026-12-24T14:40:12Z,COP,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-24T14:40:42Z,TXN,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-24T14:41:00Z,DELL,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-24T14:41:28Z,NTAP,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-24T14:41:55Z,CVX,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-24T14:42:36Z,NUE,entry_candidate,section5_gate,REJECTED,ask 289.64 outside recorded entry zone 271.72-275.03,289.64,quote 2026-12-24T14:42:30Z
+2026-12-24T14:43:04Z,ILMN,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-24T14:43:34Z,HPQ,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-24T14:44:04Z,DRI,entry_candidate,section5_gate,REJECTED,R:R 1.83 below the 2.0 floor,244.12,quote 2026-12-24T14:44:01Z
+2026-12-24T14:44:32Z,RMD,entry_candidate,section5_gate,REJECTED,ask 243.57 outside recorded entry zone 240.56-243.06,243.57,quote 2026-12-24T14:43:59Z
+2026-12-24T14:45:01Z,EQIX,system,entry,SYSTEM_ERROR,"StaleQuote: EQIX: quote 134s old, limit 90s - fill deferred to the next regular session per Section 7",,logged per Section 10
+2026-12-24T14:45:27Z,PWR,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-24T14:45:48Z,KEYS,entry_candidate,section5_gate,REJECTED,ask 334.71 outside recorded entry zone 311.37-316.33,334.71,quote 2026-12-24T14:45:44Z
+2026-12-24T14:46:12Z,TRGP,entry_candidate,section5_gate,REJECTED,R:R 1.80 below the 2.0 floor,314.5,quote 2026-12-24T14:46:01Z
+2026-12-24T14:46:35Z,MU,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-24T14:47:04Z,MPWR,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
