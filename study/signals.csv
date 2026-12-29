@@ -1384,3 +1384,23 @@ timestamp,ticker,signal_type,triggered_rule,action_taken,reason_if_rejected,pric
 2026-12-28T14:43:06Z,GRMN,entry_candidate,section5_gate,REJECTED,ask 285.95 outside recorded entry zone 282.64-285.48,285.95,quote 2026-12-28T14:42:21Z
 2026-12-28T14:43:25Z,GNRC,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
 2026-12-28T14:43:47Z,CME,entry_candidate,section5_gate,REJECTED,stop 313.50 is a round number (Section 5),341.23,quote 2026-12-28T14:43:26Z
+2026-12-29T14:37:13Z,HPE,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-29T14:37:32Z,VLO,entry_candidate,section5_gate,REJECTED,R:R 1.91 below the 2.0 floor,367.67,quote 2026-12-29T14:37:31Z
+2026-12-29T14:37:46Z,PSX,entry_candidate,section5_gate,REJECTED,ask 269.69 outside recorded entry zone 254.72-257.34,269.69,quote 2026-12-29T14:37:35Z
+2026-12-29T14:38:03Z,COP,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-29T14:38:19Z,CVX,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-29T14:38:37Z,EOG,entry_candidate,section5_gate,REJECTED,ask 157.47 outside recorded entry zone 149.25-150.57,157.47,quote 2026-12-29T14:38:09Z
+2026-12-29T14:38:52Z,XOM,entry_candidate,section5_gate,REJECTED,p 0.332 below breakeven+10pp (0.427),162,quote 2026-12-29T14:38:51Z
+2026-12-29T14:39:09Z,NTAP,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-29T14:39:20Z,DELL,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-29T14:39:37Z,NUE,entry_candidate,section5_gate,REJECTED,R:R 1.93 below the 2.0 floor,280.04,quote 2026-12-29T14:39:26Z
+2026-12-29T14:39:54Z,TXN,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-29T14:40:10Z,VEEV,entry_candidate,section5_gate,REJECTED,ask 294.00 outside recorded entry zone 276.35-279.39,294,quote 2026-12-29T14:40:02Z
+2026-12-29T14:40:26Z,HPQ,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-29T14:40:44Z,ILMN,entry_candidate,section5_gate,REJECTED,ask 249.79 outside recorded entry zone 233.98-237.80,249.79,quote 2026-12-29T14:39:50Z
+2026-12-29T14:41:00Z,ZBRA,entry_candidate,section5_gate,REJECTED,R:R 1.82 below the 2.0 floor,334.98,quote 2026-12-29T14:40:35Z
+2026-12-29T14:41:17Z,OKE,entry_candidate,section5_gate,REJECTED,ask 95.67 outside recorded entry zone 94.50-95.35,95.67,quote 2026-12-29T14:41:04Z
+2026-12-29T14:41:31Z,STLD,entry_candidate,section5_gate,REJECTED,ask 227.41 outside recorded entry zone 224.50-227.37,227.41,quote 2026-12-29T14:41:31Z
+2026-12-29T14:41:46Z,TRGP,entry_candidate,section5_gate,REJECTED,"cash would fall to -17.6%, below the 10% reserve",316.29,quote 2026-12-29T14:41:45Z
+2026-12-29T14:42:02Z,ACN,entry_candidate,layer2_debate,REJECTED,layer 2 produced no thesis,,
+2026-12-29T14:42:21Z,EQIX,entry_candidate,section5_gate,REJECTED,ask 1134.00 outside recorded entry zone 1076.94-1086.48,1134,quote 2026-12-29T14:42:20Z
